@@ -1,0 +1,11 @@
+LOGO IMAGE SLOTS
+
+Copy your PNG files into this project root (the same folder as index.html) using these exact filenames:
+
+image1.png  — GoGirls logo
+image2.png  — FANSIVA logo
+image3.png  — yyy logo / monogram
+
+image1 is used by the GoGirls desktop shortcut, Start menu entry and project window. image2 is used by the FANSIVA shortcut, Start menu entry and project window. image3 is used in yyy profile, Start menu and CRT bezel.
+
+Transparent PNGs are recommended. Until the files are supplied, simple G / F / Y fallbacks are displayed.
